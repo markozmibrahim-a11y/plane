@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://plane.so">
-  <img src="https://media.docs.plane.so/logo/plane_github_readme.png" alt="Plane Logo" width="400">
+  <img src="https://media.docs.plane.so/logo/plane_github_readme.png" alt="Plane Logo" width="420">
 </a>
 </p>
 <p align="center"><b>Modern project management for all teams</b></p>
@@ -42,7 +42,7 @@ Getting started with Plane is simple. Choose the setup that works best for you:
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Docker               | [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](https://developers.plane.so/self-hosting/methods/docker-compose)         |
 | Kubernetes           | [![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)](https://developers.plane.so/self-hosting/methods/kubernetes) |
-| All-in-one Docker    | [deployments/aio/community](./deployments/aio/community/README.md) · [docs](https://developers.plane.so/self-hosting/methods/docker-aio)                                                |
+| All-in-one Docker    | [deployments/aio/community](./deployments/aio/community/README.md) )                                                |
 
 `Instance admins` can configure instance settings with [God mode](https://developers.plane.so/self-hosting/govern/instance-admin).
 
@@ -57,8 +57,7 @@ Getting started with Plane is simple. Choose the setup that works best for you:
 - **Modules**
   Simplify complex projects by dividing them into smaller, manageable modules.
 
-- **Views**
-  Customize your workflow by creating filters to display only the most relevant issues. Save and share these views with ease.
+
 
 - **Pages**
   Capture and organize ideas using Plane Pages, complete with AI capabilities and a rich text editor. Format text, insert images, add hyperlinks, or convert your notes into actionable items.
@@ -90,7 +89,7 @@ See [CONTRIBUTING](./CONTRIBUTING.md)
   <p>
     <a href="https://plane.so" target="_blank">
       <img
-        src="https://media.docs.plane.so/GitHub-readme/github-cycles.webp"
+        src="https:"
         width="100%"
       />
     </a>
@@ -98,7 +97,7 @@ See [CONTRIBUTING](./CONTRIBUTING.md)
   <p>
     <a href="https://plane.so" target="_blank">
       <img
-        src="https://media.docs.plane.so/GitHub-readme/github-modules.webp"
+        src=""
         alt="Plane Cycles and Modules"
         width="100%"
       />
@@ -144,7 +143,7 @@ To disclose any security issues, please [report them privately on GitHub](https:
 
 There are many ways you can contribute to Plane:
 
-- Report [bugs](https://github.com/makeplane/plane/issues/new?template=--bug-report.yaml) or submit [feature requests](https://github.com/makeplane/plane/issues/new?template=--feature-request.yaml).
+- Report [bugs](https://github.com/makeplane/plane/issues/ [feature requests](https://github.com/makeplane/plane/issues/new?template=--feature-request.yaml).
 - Review the [documentation](https://docs.plane.so/) and tell us on the [Forum](https://forum.plane.so) or in a GitHub issue where it is wrong or incomplete.
 - Add or update [translations](./CONTRIBUTING.md#contributing-to-language-support).
 - Talk or write about Plane or any other ecosystem integration and [let us know](https://forum.plane.so)!
@@ -152,9 +151,7 @@ There are many ways you can contribute to Plane:
 
 Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for details on the process for submitting pull requests to us.
 
-### Repo activity
-
-![Plane Repo Activity](https://repobeats.axiom.co/api/embed/2523c6ed2f77c082b7908c33e2ab208981d76c39.svg "Repobeats analytics image")
+### Repo activit
 
 ### We couldn't have done this without you.
 
